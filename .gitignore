@@ -1,0 +1,22 @@
+# Python 缓存和编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+cook-rag-1/   # 如果你用的是这个虚拟环境
+.env           # API Key 等敏感信息
+
+# 日志文件或数据库
+*.log
+*.sqlite3
+
+# IDE 配置文件
+.idea/
+*.iml
+.DS_Store
+
+# 系统文件
+Thumbs.db
