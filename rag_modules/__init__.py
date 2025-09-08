@@ -1,4 +1,4 @@
-from .data_preparation import DataPreparationModule
+from .data_preparation_1 import DataPreparationModule
 from .index_construction import IndexConstructionModule
 from .retrieval_optimization import RetrievalOptimizationModule
 from .generation_integration import GenerationIntegrationModule
